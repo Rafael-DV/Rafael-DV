@@ -54,11 +54,3 @@ Aplicação full stack em TypeScript: API em **Node.js + Express 5** com **Mongo
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,nestjs,tailwind,vite,mongodb,postgres,prisma,docker,git,github,python,c" alt="Tecnologias">
 </p>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafael-DV/Rafael-DV/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rafael-DV/Rafael-DV/output/github-contribution-grid-snake.svg">
-  <img alt="Animação da cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Rafael-DV/Rafael-DV/output/github-contribution-grid-snake.svg">
-</picture>
